@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3:*)",
+      "Bash(go list:*)",
+      "Bash(go doc:*)",
+      "Bash(gofmt:*)",
+      "Bash(git show:*)",
+      "Bash(xargs cat:*)",
+      "Bash(GONOSUMCHECK='*' GONOSUMDB='*' go mod download:*)"
+    ]
+  }
+}
