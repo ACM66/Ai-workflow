@@ -35,3 +35,8 @@ When the user asks to commit code or create a git commit, follow the Conventiona
 3. Write a concise description in imperative mood ("add" not "added")
 4. If changes span multiple types, use the most significant one
 5. Add breaking change footer `BREAKING CHANGE:` if applicable
+6. After drafting the message, validate it with: `bash ${CLAUDE_SKILL_DIR}/scripts/check-commit.sh "<message>"`
+
+## References
+
+- For good commit message examples, see [examples/good-commits.md](examples/good-commits.md)
